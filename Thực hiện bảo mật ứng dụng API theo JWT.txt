@@ -1,0 +1,21 @@
+
+1. Add thư viện Spring Security vào project
+	-> Spring boot tự động triển khai cấu hình theo Basic Authen
+		username: user
+		password: password sinh ra khi deploy ứng dụng
+
+2. Tạo các class lưu thông tin tài khoản và các quyền
+	- Users
+	- Role
+		-> Gen ra 1 class trung gian: user_role
+
+3. Thực hiện đăng ký tài khoản cho người dùng với các role
+	tương ứng.
+	
+	3.1 Tạo giao diện UserRepository
+	3.2 Tạo UserService
+	3.3 Tạo UserServiceImpl
+	3.4 Tạo UserController (RestController)
+	
+	3.5 Thêm thư viện BCRYPT để mã hóa
+	
